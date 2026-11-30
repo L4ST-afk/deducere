@@ -48,6 +48,7 @@ def main():
         ep = os.path.join(HERE, ep_name)
         if not os.path.isfile(ep):
             print("SKIP 入口 " + ep_name + " 不存在（脚本可能已改名），本项不计入通过")
+            ok = False
             continue
         try:
             r = subprocess.run([sys.executable, ep, "--help"], capture_output=True,
@@ -55,8 +56,10 @@ def main():
             if r.returncode != 0:
                 print("SKIP 入口 " + ep_name + " --help 起不来（rc=" + str(r.returncode) +
                       "，需参数或依赖），本项不计入通过")
+                ok = False
         except Exception as e:
             print("SKIP 入口 " + ep_name + " 探测异常：" + str(e))
+            ok = False
 
     print("PASS 冒烟自检（语法级）" if ok else "FAIL 冒烟自检（语法级）")
     return 0 if ok else 1

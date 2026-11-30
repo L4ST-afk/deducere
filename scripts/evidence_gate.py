@@ -138,9 +138,10 @@ def gate(repo: Path, cmd: str | None = None, expect: str = "green") -> dict:
     checks = local_gates(repo, cmd, expect)
     codes = [c["code"] for c in checks]
     # 三种结局分开报：有发现（1）与跑不成（2）不是一回事，⛔ 不许合并成「没过」。
+    # 没有证据行或出现未定义退出码也属跑不成；只有非空且全为 0 才可判 pass。
     if any(c == 1 for c in codes):
         status = "findings"
-    elif any(c == 2 for c in codes):
+    elif not checks or any(c != 0 for c in codes):
         status = "incomplete"
     else:
         status = "pass"
