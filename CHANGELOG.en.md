@@ -2,6 +2,11 @@
 
 [中文](CHANGELOG.md) · English
 
+## Unreleased (2026-12-02) · naming detail retired
+
+- **`references/naming.md` removed**: the README already gives both names and the reading (`dē-dū-ce-re`); `SKILL.md` and `visual-language.md` now point there or to the song's own words.
+- Further textual scholarship no longer ships with the repo.
+
 ## Unreleased (2026-11-28) · "鸴" traced: the simplified form of 鷽, the song's "long-tailed bird"
 
 > Basis: evidence supplied by the user on 2026-11-28, re-checked by this seat with two searches. Honesty gap #7 is withdrawn as "unverified" and re-recorded as "verified, with one link still open".

@@ -127,7 +127,7 @@ metadata:
 
 ## 七、硬闸（⛔ 不可绕）
 
-四条硬闸借《对鸟》歌中四鸟为名（2026-11-28 拍板，来历见 [references/naming.md](references/naming.md) §八）。鸟名只是关口的代号，⛔ 不是修复条款，也不改变「鸟＝谜底」的本义。
+四条硬闸借《对鸟》歌中四鸟为名（2026-11-28 拍板，来历见 README「命名」一段）。鸟名只是关口的代号，⛔ 不是修复条款，也不改变「鸟＝谜底」的本义。
 
 1. **翠闸**（辨征出口）：辨征问出口未过 ⇒ ⛔ 进循链问。没有红灯就读码猜根因，是本件要防的第一失败。
 2. **雉闸**（红绿双态）：验真问未拿到「同一命令先红后绿」⇒ ⛔ 宣布修好。先红后绿本身就是预登记：⛔ 中途改断言把测试凑绿。
@@ -182,7 +182,6 @@ python3 -m unittest discover -s tests -q   # 双硬闸业务回归，期望 OK�
 - [references/reporting-and-handoff.md](references/reporting-and-handoff.md)：汇报八段、收尾清理清单、回滚点、逐项验证。
 - [references/provenance.md](references/provenance.md)：独立实现声明、血缘切断说明。
 - [references/pending-thresholds.md](references/pending-thresholds.md)：已转正阈值与待校准项（P 池形态，未准入项⛔ 进正文硬判据）。
-- [references/naming.md](references/naming.md)：定名与拉丁名考据（只记名字由来，不定义功能）。
 - [references/visual-language.md](references/visual-language.md)：对外视觉造型、配色、构图与禁用项。
 - [scripts/verify_red_green.py](scripts/verify_red_green.py)：雉闸——红绿双态证伪硬闸。
 - [scripts/check_clean.py](scripts/check_clean.py)：鸽闸——收尾探针残留硬闸。

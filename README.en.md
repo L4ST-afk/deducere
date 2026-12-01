@@ -16,7 +16,7 @@
 
 **Deducere** is a disciplined debugging and root-cause isolation skill for AI coding agents. It enforces reproducible red-green verification, ranked falsifiable hypotheses, single-variable instrumentation, and post-fix workspace hygiene — separating *educated guessing* from *proven root-cause repair*.
 
-The Chinese name **对鸟** follows the national intangible cultural heritage antiphonal folk song from Yueqing, Wenzhou, where every question demands an exact, rhythm-locked answer before the song may proceed; the Latin name **Deducere** means to trace down and deduce. Naming and canonical pronunciation are fixed in [references/naming.md](references/naming.md).
+The Chinese name **对鸟** follows the national intangible cultural heritage antiphonal folk song from Yueqing, Wenzhou, where every question demands an exact, rhythm-locked answer before the song may proceed; the Latin name **Deducere** means to trace down and deduce. Read it as dē-dū-ce-re; the Latin name is a retrieval anchor only.
 
 ---
 
@@ -64,7 +64,6 @@ python3 scripts/check_clean.py --repo .
 ├── SKILL.md                    # Six-phase rule book, hypothesis ranking, stop-loss thresholds
 ├── references/
 │   ├── 判据表.md               # 30 criteria (question / violation / symptom; Chinese canonical)
-│   ├── naming.md               # Naming, canonical pronunciation, rejected candidates
 │   ├── feedback-loops.md       # Feedback-loop seams, tightening, nondeterministic bugs
 │   ├── hypothesis-methods.md   # Sibling-skill comparison, boundary bisection, panel review
 │   ├── anti-patterns.md        # Root-fix anti-patterns, case-vs-general, prevention options
