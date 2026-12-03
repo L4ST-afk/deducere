@@ -2,9 +2,7 @@
 
 [中文](README.md) · [English](README.en.md)
 
-<!-- cover slot: once `docs/cover.jpg` lands, insert
-     <img src="docs/cover.jpg" alt="对鸟 Deducere — 墨绿毡布上四枚分离錾金鸟铭牌，四鸟相向，眼宝为祖母绿、白钻、红宝石、蓝宝石，间杂 20 世纪贸易彩珠" width="720">
-     ⛔ No placeholder link while the image is missing. -->
+<img src="docs/cover.jpg" alt="对鸟 Deducere — 墨绿毡布上四枚分离錾金鸟铭牌，四鸟相向，眼宝为祖母绿、白钻、红宝石、蓝宝石，间杂 20 世纪贸易彩珠" width="720">
 
 > 视觉造型、四鸟四宝对位、錾金与彩珠源流及三层对仗（时间／空间／含义）的定版规则见 [references/visual-language.md](references/visual-language.md)。
 
@@ -13,6 +11,10 @@
 > 问打铜铃声声急，答机括何处鸣。
 > 疑窦未破，赤瞳如烽；一问一证，循迹追踪。
 > 不凭臆测改一字，必先致赤而后绿，断在坏源初生处。
+
+> **一句话**：把一个 bug 从「猜」逼到「证」——先复现红、再定位、单变量试改，修完转绿才算数。
+> **什么时候用**：报错在、原因不明；或改了几处，说不清是哪处修好的。
+> **先看**：`SKILL.md` 的四问三账；三个校验脚本在 `scripts/`。
 
 **问题排查与根因定位 Skill**：只凭可复现证据链定位故障根源，用先复现、排序假设、单一变量最小插桩与隔离试改，把「瞎猜乱改」与「真正修好」彻底拆开。
 
