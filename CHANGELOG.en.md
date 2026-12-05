@@ -2,11 +2,20 @@
 
 [中文](CHANGELOG.md) · English
 
-> This repo carries no separate version number; see the README for the current main state. This log records date sections per push batch; a dated section is the state of main at that time.
+> **Current main: 1.1.0** (usable straight from a clone; increments after 1.1.0 are recorded as dated sections). This log records date sections per push batch: a dated section is the state of main at that time, and versioned sections are closed milestones.
+
+## 2026-12-05
+
+### Two more measurement disciplines: blame the thread, enumerate the entrances
+
+- **Source case**: a GUI tab-switch stall (the cursor was zeroed, so the live stream replayed a 3.3 MB log from offset 0). The same data had already been sliced on the first-paint endpoint, but the streaming entrance was left alone — "88 ms on the endpoint, 16 s for the human".
+- **Discipline five · blame the thread, not the latency**: what people call "slow" is the main thread being pinned by a long task; endpoint timing is a different measurement. Answer "which process / thread" first, then milliseconds, and attribute it to a function with a share.
+- **Discipline six · enumerate every entrance to the same data**: first-paint REST, live stream, paging button, polling timer, report re-fetch — list them all, gate the rest whenever you change one, and retest each. If the user still sees the stall after your fix, redo the attribution; ⛔ do not stack a second patch on the first.
+- **Also**: `anti-patterns.md` gains four "performance-side rationalisations"; `pending-thresholds.md` T11 records case 1 and stays a candidate (a second case is still required); the index lines in `SKILL.md` and `feedback-loops.md` move from four disciplines to six.
 
 ## 2026-12-02
 
-### naming detail retired
+### Naming detail retired
 
 - **`references/naming.md` removed**: the README already gives both names and the reading (`dē-dū-ce-re`); `SKILL.md` and `visual-language.md` now point there or to the song's own words.
 - Further textual scholarship no longer ships with the repo.
@@ -15,8 +24,7 @@
 
 ### Anti-pattern volume gains a fourth death mode: self-evaluation leniency
 
-> Basis: one full read of an external engineering collection — part 6, "Harness design for long-running application development" (2026-03-24).
-> Per-article mechanisms and the per-candidate difference set are in the internal review ledger (not shipped with this repo).
+> Basis: a full read of a public long-form piece on long-running application development (article 6, "Harness design for long-running application development", 2026-03-24); the per-article mechanisms and per-candidate difference set stay in the internal review ledger and do not ship.
 
 - **The gap**: `anti-patterns.md` §6 had three death modes (observation miss / target drift / revision drift) — **all inside the "look at the image" loop** — and none of them governed **who does the judging**. J17 covers "same command, same assertion" but says nothing about **who is allowed to turn the light green**.
 - **External mechanism**: ask an agent to evaluate its own output and it will **confidently praise** work a human sees as plainly mediocre; worst on subjective tasks (no binary check equivalent), but it shows poor judgment even where verifiable outcomes exist. Key conclusion: **separating generation from evaluation is a strong lever, but separation alone does not remove leniency** — the evaluator is still an LLM; what works is tuning the standalone evaluator to be skeptical, and once external feedback exists the generator has something concrete to iterate against.
@@ -44,7 +52,7 @@
 
 ### The red/green gate reads out the actual failure line for you
 
-> Basis: field debugging of a sibling criteria set's entry pipeline (2026-11-28; the three reds behind another criteria set's entries).
+> Basis: field debugging of a sibling criteria set's entry pipeline (2026-11-28; the three reds at entry time).
 
 - **Gap**: on "symptom mismatch" `verify_red_green.py` said only that the regex was not hit, not what actually failed; the person locking the red had to rerun raw and dig through long output. Three reds took three re-locks (probe tripped the duplicate-title guard / `--match` named a neighbouring failure / wrapper mapped red and green backwards) — the gate caught every one, but each cost an extra round trip.
 - **Red/green gate**: on mismatch it now also prints the command's **actual last line** and names the next step ("do not edit `--match` to fit the output; fix the probe"); new regression `test_28`.
@@ -55,7 +63,7 @@
 
 ### The evidence gate gains a local fallback
 
-> Basis: one task card's — structural-analogy survey and graceful-degradation refit (2026-11-27).
+> Basis: a structural-analogy survey and graceful-degradation refit from one mirror-site rebuild (2026-11-27).
 
 - **Gap**: the evidence ledger requires every conclusion to trace back to a command and an exit code, and its full form relies on an external review channel. With no channel there were only two options: ship nothing, or write "reviewed" over "not reviewed" — the second is a false ledger.
 - **New `scripts/evidence_gate.py`**: probes the executable named by `DEDUCERE_REVIEW_CHANNEL`. Present → reports `external: true` and hands over to the channel. Absent → runs the three local gates only (residue, red-green, syntax smoke) and records "enhancement not enabled: missing external review channel".
