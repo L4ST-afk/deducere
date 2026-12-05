@@ -2,11 +2,18 @@
 
 [中文](CHANGELOG.md) · English
 
-## Unreleased (2026-12-02) · naming detail retired
+> This log records date sections per push batch; a dated section is the state of main at that time.
+
+## 2026-12-02
+
+### naming detail retired
 
 - **`references/naming.md` removed**: the README already gives both names and the reading (`dē-dū-ce-re`); `SKILL.md` and `visual-language.md` now point there or to the song's own words.
 - Further textual scholarship no longer ships with the repo.
-## Unreleased (2026-12-01) · Anti-pattern volume gains a fourth death mode: self-evaluation leniency
+
+## 2026-12-01
+
+### Anti-pattern volume gains a fourth death mode: self-evaluation leniency
 
 > Basis: one full read of an external engineering collection — part 6, "Harness design for long-running application development" (2026-03-24).
 > Per-article mechanisms and the per-candidate difference set are in the internal review ledger (not shipped with this repo).
@@ -17,7 +24,9 @@
 - **Why no new J entry**: the criteria table is a numbered hard ledger and a new entry must pass its own gate; this round only adds a sibling death mode inside the volume.
 - **Not adopted**: the long-running handoff and parallel locking from articles 4/5 (this skill diagnoses a single case and does not run multi-session continuations); the sprint contract and three-agent architecture from article 6 (this skill explicitly does not build its own review seat, and handoff format belongs to the handoff piece).
 
-## Unreleased (2026-11-28) · "鸴" traced: the simplified form of 鷽, the song's "long-tailed bird"
+## 2026-11-28
+
+### "鸴" traced: the simplified form of 鷽, the song's "long-tailed bird"
 
 > Basis: evidence supplied by the user on 2026-11-28, re-checked by this seat with two searches. Honesty gap #7 is withdrawn as "unverified" and re-recorded as "verified, with one link still open".
 
@@ -25,7 +34,7 @@
 - **One link still open**: the dictionaries record only the bird's appearance; "the red-billed blue magpie was anciently called 鷽" is matched by description, with no classical text found that names it directly, nor any Yueqing gazetteer.
 - **naming.md**: §8's 鸴闸 row now names the song bird; its image is inverted from the Shuowen "bird that knows what is to come" — the gate forbids predicting the outcome; §6 gains four sources.
 
-## Unreleased (2026-11-28) · The four hard gates take the song's birds as names: Kingfisher / Pheasant / Dove / Xu
+### The four hard gates take the song's birds as names: Kingfisher / Pheasant / Dove / Xu
 
 > Basis: user sign-off on 2026-11-28. Provenance and the honesty gap: `references/naming.md` §8.
 
@@ -33,7 +42,7 @@
 - **Scripts**: the first docstring line of `verify_red_green.py` and `check_clean.py` carries the gate name; file names and output tokens (`PASS-RED` etc.) are untouched.
 - **naming.md**: new §8 mapping table; honesty gap #7 (the link between 「鸴」 and the song's 「长尾巴丁」, its meaning and reading, are unverified).
 
-## Unreleased (2026-11-28) · The red/green gate reads out the actual failure line for you
+### The red/green gate reads out the actual failure line for you
 
 > Basis: field debugging of a sibling criteria set's entry pipeline (2026-11-28; the three reds behind another criteria set's entries).
 
@@ -42,7 +51,9 @@
 - **Feedback-loops volume**: adds "four rules for a self-built red" (read the failure line before locking / probe inputs must clear unrelated guards / wrapper mapping and stderr / what the red really is for a missing entry point) and "time each gate before batching" (batches that exceed the foreground wait get stopped mid-way and leave a half-written tree).
 - **Corruption signals**: adds "re-locking fails, so edit `--match` to fit the output".
 
-## Unreleased (2026-11-27) · The evidence gate gains a local fallback
+## 2026-11-27
+
+### The evidence gate gains a local fallback
 
 > Basis: one task card's — structural-analogy survey and graceful-degradation refit (2026-11-27).
 
@@ -53,7 +64,7 @@
 - **Repository-root resolution**: `check_clean.py` wants a Git repository root and reports `[USAGE ERROR]` for a subdirectory. `resolve_repo()` walks up with `git rev-parse --show-toplevel`; when there is no root it records "could not run".
 - **What is lost**: whether the symptom is the one the user reported (locally only the command's redness is proven), whether the fix sits where the bad value was first produced (J18 needs a human on the causal chain), and whether an interval re-check holds (J24 needs time).
 
-## Unreleased (2026-11-27) · Branch protection: add quality-gate aggregate
+### Branch protection: add quality-gate aggregate
 
 - **Problem**: the repo had no branch protection at all; anyone, including the local pipeline, could push straight to main.
 - **Change**: a `quality-gate` aggregate job at the end of `selftest.yml` (`needs: [checks, docs]`, `if: always()`): both the offline gate and the docs gate must succeed; failure, cancellation, or skip turns it red.
