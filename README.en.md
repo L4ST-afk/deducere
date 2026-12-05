@@ -2,9 +2,7 @@
 
 [中文正本 (canonical)](README.md) · English
 
-<!-- cover slot: once `docs/cover.jpg` lands, insert
-     <img src="docs/cover.jpg" alt="Deducere — four separated hammered-gold bird plaques on deep forest-green felt, facing antiphonally, with emerald, white diamond, ruby, and sapphire eye stones and 20th-century trade beads" width="720">
-     ⛔ No placeholder link while the image is missing. -->
+<img src="docs/cover.jpg" alt="Deducere — four separated hammered-gold bird plaques on deep forest-green felt, facing antiphonally, with emerald, white diamond, ruby, and sapphire eye stones and 20th-century trade beads" width="720">
 
 > Visual canon (bird–stone mapping, goldwork and bead origins, and the three antitheses of time / space / meaning): [references/visual-language.md](references/visual-language.md) (Chinese canonical).
 
