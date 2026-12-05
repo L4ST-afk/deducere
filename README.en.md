@@ -1,4 +1,4 @@
-# Deducere (对鸟) · Evidence-Driven Root-Cause Debugging
+# Deducere (对鸟)
 
 [中文正本 (canonical)](README.md) · English
 

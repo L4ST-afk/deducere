@@ -1,4 +1,4 @@
-# 对鸟 Deducere · 证据链根因定位与故障归因
+# 对鸟Deducere
 
 [中文](README.md) · [English](README.en.md)
 
