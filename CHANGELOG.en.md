@@ -6,6 +6,16 @@
 
 - **`references/naming.md` removed**: the README already gives both names and the reading (`dē-dū-ce-re`); `SKILL.md` and `visual-language.md` now point there or to the song's own words.
 - Further textual scholarship no longer ships with the repo.
+## Unreleased (2026-12-01) · Anti-pattern volume gains a fourth death mode: self-evaluation leniency
+
+> Basis: voyage 61130NB (`anthropic-harness-p1`), full read of "Harness design for long-running application development" (2026-03-24).
+> Per-article mechanisms and the per-candidate difference set are in `天明渡Aurora/internal-reviews/anthropic-harness-p1-研判账.md`.
+
+- **The gap**: `anti-patterns.md` §6 had three death modes (observation miss / target drift / revision drift) — **all inside the "look at the image" loop** — and none of them governed **who does the judging**. J17 covers "same command, same assertion" but says nothing about **who is allowed to turn the light green**.
+- **External mechanism**: ask an agent to evaluate its own output and it will **confidently praise** work a human sees as plainly mediocre; worst on subjective tasks (no binary check equivalent), but it shows poor judgment even where verifiable outcomes exist. Key conclusion: **separating generation from evaluation is a strong lever, but separation alone does not remove leniency** — the evaluator is still an LLM; what works is tuning the standalone evaluator to be skeptical, and once external feedback exists the generator has something concrete to iterate against.
+- **Landed**: `references/anti-patterns.md` gains §6.1 "Fourth death mode: self-evaluation leniency", four criteria: (1) the green light in the verification question cannot be issued by the producer ("the command is green" ≠ "the fix is right"); (2) self-assessment is only a hypothesis to be verified and must be labelled "self-assessed" in reports; (3) the debugging skill does not build its own review seat — it only requires that you know you skew positive and therefore do not settle the account on your own judgment; (4) no new gate, no new J number.
+- **Why no new J entry**: the criteria table is a numbered hard ledger and a new entry must pass its own gate; this round only adds a sibling death mode inside the volume.
+- **Not adopted**: the long-running handoff and parallel locking from articles 4/5 (this skill diagnoses a single case and does not run multi-session continuations); the sprint contract and three-agent architecture from article 6 (this skill explicitly does not build its own review seat, and handoff format belongs to the handoff piece).
 
 ## Unreleased (2026-11-28) · "鸴" traced: the simplified form of 鷽, the song's "long-tailed bird"
 
