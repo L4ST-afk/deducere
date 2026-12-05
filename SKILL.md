@@ -6,7 +6,7 @@ metadata:
   version: "1.1.0"
 ---
 
-# 对鸟Deducere · 四问三账根因诊断
+# 对鸟Deducere
 
 `SKILL_DIR` 指当前 skill 的绝对目录；`<python>` 指 Python 3.10+。
 
