@@ -2,9 +2,7 @@
 
 [中文](README.md) · [English](README.en.md)
 
-<!-- cover slot: once `docs/cover.jpg` lands, insert
-     <img src="docs/cover.jpg" alt="对鸟 Deducere — 墨绿毡布上四枚分离錾金鸟铭牌，四鸟相向，眼宝为祖母绿、白钻、红宝石、蓝宝石，间杂 20 世纪贸易彩珠" width="720">
-     ⛔ No placeholder link while the image is missing. -->
+<img src="docs/cover.jpg" alt="对鸟 Deducere — 墨绿毡布上四枚分离錾金鸟铭牌，四鸟相向，眼宝为祖母绿、白钻、红宝石、蓝宝石，间杂 20 世纪贸易彩珠" width="720">
 
 > 视觉造型、四鸟四宝对位、錾金与彩珠源流及三层对仗（时间／空间／含义）的定版规则见 [references/visual-language.md](references/visual-language.md)。
 
