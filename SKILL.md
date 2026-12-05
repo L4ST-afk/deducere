@@ -176,7 +176,7 @@ python3 -m unittest discover -s tests -q   # 双硬闸业务回归，期望 OK�
 
 - [references/判据表.md](references/判据表.md)：判据（问法／判违规／症状句／可选深读）。
 - [references/feedback-loops.md](references/feedback-loops.md)：十种接缝、收紧回路、非确定 bug、建不出回路时的降级。
-- [references/performance-measurement.md](references/performance-measurement.md)：性能回归四条测量纪律（同条件基线／单变量定位／越波动才算赢／记账防重），T11 候选，接进四问三账；量具与优化模式指针归独立 `performance-optimization`。
+- [references/performance-measurement.md](references/performance-measurement.md)：性能回归六条测量纪律（同条件基线／单变量定位／越波动才算赢／记账防重／归到线程不归到时延／枚举同一数据的全部入口），T11 候选，接进四问三账；量具与优化模式指针归独立 `performance-optimization`。
 - [references/hypothesis-methods.md](references/hypothesis-methods.md)：兄弟件对照、边界二分、合议流程与降级、第三方库查证、停挖重排。
 - [references/anti-patterns.md](references/anti-patterns.md)：源头修反模式、个例／普遍二分、防再犯三选一、条件等待。
 - [references/reporting-and-handoff.md](references/reporting-and-handoff.md)：汇报八段、收尾清理清单、回滚点、逐项验证。
