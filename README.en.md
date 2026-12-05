@@ -2,7 +2,9 @@
 
 [中文正本 (canonical)](README.md) · English
 
-<img src="docs/cover.jpg" alt="Deducere — four separated hammered-gold bird plaques on deep forest-green felt, facing antiphonally, with emerald, white diamond, ruby, and sapphire eye stones and 20th-century trade beads" width="720">
+<!-- cover slot: once `docs/cover.jpg` lands, insert
+     <img src="docs/cover.jpg" alt="Deducere — four separated hammered-gold bird plaques on deep forest-green felt, facing antiphonally, with emerald, white diamond, ruby, and sapphire eye stones and 20th-century trade beads" width="720">
+     ⛔ No placeholder link while the image is missing. -->
 
 > Visual canon (bird–stone mapping, goldwork and bead origins, and the three antitheses of time / space / meaning): [references/visual-language.md](references/visual-language.md) (Chinese canonical).
 
@@ -11,10 +13,6 @@
 > *One asks which bird rings like a striking brass bell; the other answers where the mechanism sounds.*
 > *Until doubt is broken, the crimson eye burns like a beacon; one question, one proof, tracking the trace to its source.*
 > *Never alter a single line on guesswork — first force the red, then turn it green, severing the fault where the bad value is born.*
-
-> **In one line**: Force a bug from "guess" to "proof" — reproduce red, isolate one variable at a time, and only call it fixed when it turns green.
-> **When you need it**: Something fails and nobody can say why; or you changed three places and cannot tell which one fixed it.
-> **Start here**: the four questions and three ledgers in `SKILL.md`; three check scripts under `scripts/`.
 
 **Deducere** is a disciplined debugging and root-cause isolation skill for AI coding agents. It enforces reproducible red-green verification, ranked falsifiable hypotheses, single-variable instrumentation, and post-fix workspace hygiene — separating *educated guessing* from *proven root-cause repair*.
 
